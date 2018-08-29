@@ -29,6 +29,6 @@ access_token        = MY_ACCESS_TOKEN
 access_token_secret = MY_ACCESS_TOKEN_SECRET
 ```
 
-**Note**
-* Each section can only have a single key. For instance you cannot define "url" several times in [hal].
+**Notes:**
+* Each section can only have a single key.
 * Do not surround value with quotes or double quotes!
