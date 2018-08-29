@@ -19,7 +19,7 @@ Once the query plan is built, it can be executed:
 * The task assigned to a given node ends once all the entries returned by its children have been processed.
 * The query plan is fully executed once the root has finished its job.
 
-== Queries ==
+## Queries
 
 A `Query` is an object which characterize the data of interest in a unified format. This object is inspired from SQL background and typically embeds:
 * an action: `ACTION_CREATE`, `ACTION_GET`, `ACTION_UPDATE`, `ACTION_DELETE`
