@@ -10,9 +10,9 @@ Creating this file is usually not required, since minifold use reasonable defaul
 [ldap]
 dn_user   = ou=users,dc=MY_FIRM,dc=fr
 dn_groups = ou=groups,dc=MY_FIRM,dc=fr
-host     = MY_LDAP_HOSTNAME
-username = uid=MY_LDAP_UID,ou=users,dc=MY_FIRM,dc=fr 
-password = MY_LDAP_PASSWORD
+host      = MY_LDAP_HOSTNAME
+username  = uid=MY_LDAP_UID,ou=users,dc=MY_FIRM,dc=fr 
+password  = MY_LDAP_PASSWORD
  
 [dblp]
 url = http://dblp.dagstuhl.de/search
