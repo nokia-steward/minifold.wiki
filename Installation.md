@@ -11,7 +11,15 @@ sudo apt-get install git python3 python3-urllib3 python3-pycountry python3-ldap3
 ```
 mkdir ~/git
 cd ~/git
-git clone gitolite3@atlantic.enst.fr:minifold
+git clone https://github.com/nokia/minifold 
 cd minifold
-sudo python ./setup.py install
+sudo python3 ./setup.py install
+```
+
+# Test
+
+Check that you can import minifold from your Python3 interpreter.
+```
+python3
+>>> import minifold
 ```
