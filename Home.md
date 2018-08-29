@@ -11,7 +11,7 @@ Minifold is a program written in [https://en.wikipedia.org/wiki/Python_(programm
 Minifold is a simplified version of [[Object_Centric_Networking|manifold]], a project initiated but University Pierre et Marie Curie, which implements Object Centric Networking Paradigm:
 * Objects are named and made of typed attributes
 * They are announced by some object providers, and queried by object consumers.
-* A query plane may involve several object from various sources in order to combine them and extract some relevant information (~ Layer 2). It is typically distributed over several nodes of the network, which execute a sub-part of the query plane.
-* Ideally the consumer should only express a "simple" query and let the network establish the query plane by itself by taking advantage of the semantic links connecting the objects (~ Layer 3).
+* A query plane may involve several object from various sources in order to combine them and extract some relevant information (L2). It is typically distributed over several nodes of the network, which execute a sub-part of the query plane.
+* Ideally the consumer should only express a "simple" query and let the network establish the query plane by itself by taking advantage of the semantic links connecting the objects (L3).
 
-Minifold can be seen as a framework inspired from SQL to manipulate heterogeneous data (XML files, CSV files, LDAP server, DBLP server, HAL server). Contrary to manifold, the developer has to specify an explicit query plane.
+Minifold implements only the Layer 2. Hence, the developer has to specify an explicit query plane. Minifold can be seen as a framework inspired from SQL to manipulate heterogeneous data (XML files, CSV files, LDAP server, DBLP server, HAL server).
