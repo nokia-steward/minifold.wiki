@@ -4,7 +4,7 @@ The configuration is stored in `~/.minifoldrc`. It allows to change the default 
 
 Creating this file is usually not required, since minifold use reasonable default values.
 
-'''Template:'''
+**Template:**
 
 ```
 [ldap]
