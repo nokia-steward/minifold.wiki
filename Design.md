@@ -121,7 +121,10 @@ hal_connector = HalConnector()
 entries = hal_connector.query(Query(
   action     = ACTION_READ,
   object     = "publication",
-  attributes = ["title_s", "producedDateY_i", "authFullName_s", "conferenceTitle_s"],
+  attributes = [
+    "title_s", "producedDateY_i",
+    "authFullName_s", "conferenceTitle_s"
+  ],
   filters    = BinaryPredicate("authFullName_s", "==", "Fabien Mathieu")
 ))
 
