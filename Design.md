@@ -2,13 +2,12 @@
 
 The design of minifold is based on three main entities:
 * **Queries** characterizes a set of objects of interest.
-* **Entries** gather the set of objects to a given [[minifold#Queries|query]]. In minifold, entries is represented by a list of dictionaries.
+* **Entries** gather the set of objects to a given query. In minifold, entries is represented by a list of dictionaries.
 * **Nodes** are in charge to perform the processing related to queries and entries. A node may have children in charge of performing some sub-tasks. This induces a directed acyclic graph structure (usually a tree). 
 
-The resulting graph corresponds to the query plan. It is built as follows:
-* There are two kinds of nodes:
-** **Connectors** corresponds to its leaves. They are in charge of wrapping sources of data and are called. They translate minifold queries according to the remote platform paradigm (e.g. a LDAP query, a HAL query, etc)
-** **Operators** corresponds to the other nodes. They usually implements simple operations (like SQL operators) on the data.
+The resulting graph corresponds to the query plan. There are two kinds of nodes:
+* **Connectors** corresponds to its leaves. They are in charge of wrapping sources of data and are called. They translate minifold queries according to the remote platform paradigm (e.g. a LDAP query, a HAL query, etc)
+* **Operators** corresponds to the other nodes. They usually implements simple operations (like SQL operators) on the data.
 
 Once the query plan is built, it can be executed:
 * The arcs of the query plan graph are traversed forward by queries and backward by entries.
