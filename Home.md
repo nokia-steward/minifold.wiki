@@ -8,7 +8,7 @@ Minifold is a program written in [python3](https://en.wikipedia.org/wiki/Python_
 
 # Overview
 
-Minifold is a simplified version of Manifold, a project initiated but University Pierre et Marie Curie, which implements Object Centric Networking Paradigm:
+Minifold is a simplified version of Manifold, a project initiated by University Pierre et Marie Curie (UPMC) and which implements Object Centric Networking Paradigm:
 * Objects are named and made of typed attributes
 * They are announced by some object providers, and queried by object consumers.
 * A query plane may involve several object from various sources in order to combine them and extract some relevant information (L2). It is typically distributed over several nodes of the network, which execute a sub-part of the query plane.
