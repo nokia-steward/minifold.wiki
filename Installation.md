@@ -18,7 +18,7 @@ sudo python3 ./setup.py install
 
 # Test
 
-Check that you can import minifold from your Python3 interpreter.
+Check if you can import minifold from your Python3 interpreter.
 ```
 python3
 >>> import minifold
