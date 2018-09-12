@@ -1,6 +1,6 @@
 # Introduction
 
-Minifold is a program written in [https://en.wikipedia.org/wiki/Python_(programming_language) python3] able to query a set of heterogeneous sources of data.
+Minifold is a program written in [python3](https://en.wikipedia.org/wiki/Python_(programming_language)) able to query a set of heterogeneous sources of data.
 * [HAL](https://hal.archives-ouvertes.fr/), through the HAL API,
 * [DBLP](http://dblp.uni-trier.de), through the DBLP API,
 * a LDAP server,
