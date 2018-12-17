@@ -15,8 +15,8 @@ username  = uid=MY_LDAP_UID,ou=users,dc=MY_FIRM,dc=fr
 password  = MY_LDAP_PASSWORD
  
 [dblp]
-url = http://dblp.dagstuhl.de/search
-#url = http://dblp.uni-trier.de/search
+url = http://dblp.dagstuhl.de
+#url = http://dblp.uni-trier.de
  
 [hal]
 url = https://api.archives-ouvertes.fr/search
