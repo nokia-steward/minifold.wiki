@@ -1,7 +1,7 @@
 # Operators
 
 <table class="wikitable" style="text-align:center; width:80%;">
-<caption> minifold operators
+<caption><b>minifold operators</b>
 </caption>
 <tbody><tr>
   <th scope="col">File</th>
@@ -75,7 +75,7 @@
 # Connectors
 
 <table class="wikitable" style="text-align:center; width:80%;">
-<caption> minifold connectors and functions
+<caption><b>minifold connectors and functions</b>
 </caption>
 <tbody><tr>
   <th scope="col">File</th>
@@ -91,17 +91,27 @@
   <td><code>dblp.py</code></td>
   <td><code>DblpConnector</code></td>
   <td>N/A</td>
-  <td>Wrap a DBLP server.</td>
+  <td>Wrap a <a href="https://dblp.uni-trier.de">DBLP server</a>.</td>
+</tr><tr>
+  <td><code>download.py</code></td>
+  <td><code>DownloadConnector</code></td>
+  <td><code>download</code></td>
+  <td>Download a web page.</td>
 </tr><tr>
  <td><code>entries_connector.py</code></td>
  <td><code>EntriesConnector</code></td>
  <td>N/A</td>
  <td>Wrap a list of homogeneous python dicts.</td>
 </tr><tr>
+  <td><code>google_scholar.py</code></td>
+  <td><code>GoogleScholarConnector</code></td>
+  <td>N/A</td>
+  <td>Wrap <a href="https://scholar.google.com/">Google Scholar</a>.</td>
+</tr><tr>
   <td><code>hal.py</code></td>
   <td><code>HalConnector</code></td>
   <td>N/A</td>
-  <td>Wrap a HAL server.</td>
+  <td>Wrap a <a href="https://hal.archives-ouvertes.fr/">HAL server</a>.</td>
 </tr><tr>
   <td><code>html_table.py</code></td>
   <td><code>HtmlTableConnector</code></td>
@@ -112,7 +122,17 @@
   <td><code>ldap.py</code></td>
   <td><code>LdapConnector</code></td>
   <td>N/A</td>
-  <td>Wrap a LDAP server. DN is resolved according to the FROM clause of the Query.</td>
+  <td>Wrap a <a href="https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol">LDAP server</a>. The <code>DN</code> is resolved according to the <code>FROM</code> clause of the Query.</td>
+</tr><tr>
+  <td><code>mongo.py</code></td>
+  <td><code>MongoConnector</code></td>
+  <td>N/A</td>
+  <td>Wrap a <a href="https://www.mongodb.com">Mongo database</a>.</td>
+</tr><tr>
+  <td><code>twitter.py</code></td>
+  <td><code>TwitterConnector</code></td>
+  <td>N/A</td>
+  <td>Wrap <a href="https://twitter.com">Twitter</a>.</td>
 </tr>
 </tbody>
 </table>
