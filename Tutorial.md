@@ -40,11 +40,11 @@ pprint(select(users, ["lastname"]))
 ```
 [{'lastname': 'Doe'}, {'lastname': 'Connor'}, {'lastname': 'Parker'}]
 ```
-Similarly you could get firstnames as follows:
+Similarly, you could get firstnames as follows:
 ```python
 pprint(select(users, ["firstname"]))
 ```
-and obtain:
+**Result:**
 ```
 [{'firstname': 'John'}, {'firstname': 'John'}, {'firstname': 'Peter'}]
 ```
