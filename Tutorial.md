@@ -268,6 +268,10 @@ pipeline = UnionConnector([
         EntriesConnector(girls)
     )
 ])
+
+q = Query()
+entries = pipeline.query(q)
+pprint(entries)
 ```
 **Results:**
 ```
@@ -295,6 +299,18 @@ pipeline = UnionConnector([
         EntriesConnector(girls)
     )
 ])
+
+q = Query()
+entries = pipeline.query(q)
+pprint(entries)
+```
+**Results:**
+```
+[{'firstname': 'John', 'gender': 'male', 'lastname': 'Doe'},
+ {'firstname': 'John', 'gender': 'male', 'lastname': 'Connor'},
+ {'firstname': 'Peter', 'gender': 'male', 'lastname': 'Parker'},
+ {'firstname': 'Sarah', 'gender': 'female', 'lastname': 'Connor'},
+ {'firstname': 'Jane', 'gender': 'female', 'lastname': 'Doe'}]
 ```
 ## Playing with heterogeneous data sources
 
