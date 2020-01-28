@@ -3,10 +3,10 @@
 Minifold is a program written in [python3](https://en.wikipedia.org/wiki/Python_(programming_language)) able to query a set of heterogeneous sources of data.
 * [HAL](https://hal.archives-ouvertes.fr/), through the HAL API,
 * [DBLP](http://dblp.uni-trier.de), through the DBLP API,
-* a [LDAP](https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol) server,
+* [LDAP](https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol) server,
 * tabular-based files (i.e. CSV files, HTML files containing a table...),
-* twitter
-* ...
+* [twitter](https://twitter.com)
+* [(see the full list ...)](https://github.com/nokia/minifold/wiki/Framework)
 
 # Overview
 
