@@ -8,6 +8,8 @@ Minifold is a program written in [python3](https://en.wikipedia.org/wiki/Python_
 * [twitter](https://twitter.com)
 * [(see the full list ...)](https://github.com/nokia/minifold/wiki/Framework)
 
+It also provide SQL-like operators two manipulate the resulting streams of data.
+
 # Overview
 
 Minifold is a simplified version of Manifold, a project mainly developed by [Jordan Augé](https://github.com/jordanauge), [Marc-Olivier Buob](https://github.com/ibgp2) and [Loïc Baron](https://github.com/loicbaron) at University Pierre et Marie Curie (UPMC) and which implements Object Centric Networking Paradigm:
