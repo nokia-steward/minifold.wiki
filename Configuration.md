@@ -1,12 +1,12 @@
 # Configuration
 
-Minifold configuration aims at avoiding to hard-code configuration settings in your python script.
+Minifold can run without writting any configuration file. Such files are only useful to separate in your application its implementation and its settings.
 
-Configuration settings are fetched from json file(s) usually located in `~/.minifold/conf/` but be placed elsewhere. Such json files can be loaded using `minifold.config`. The `Config` instance can be used to craft `Connectors` based on those templates. 
+Configuration settings are fetched from one or more json files, usually located in `~/.minifold/conf/`. Such json files can be loaded by using a `Config` instance (imported from `minifold.config`). The resulting `Config` instance can therefore be used to craft `Connectors` based on the loaded templates. 
 
 ## Step-by-step example
 
-In the first step, we define to templates to create easily some connectors. In the second step, we create a python script taking advantage of this configuration file. The third step checks if it works.
+We now detail how to use such templates. In the first step, we define to templates to create easily some connectors. In the second step, we create a python script taking advantage of this configuration file. The third step checks if it works.
 
 1. Create `~/.minifold/conf/dblp.json`:
 
