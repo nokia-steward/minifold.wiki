@@ -302,7 +302,7 @@ The principe remains the same. Instead of using `EntriesConnector`, you just rel
 * If the data source is remote, it is a good idea to use `CacheConnector`. Hence, you avoid to run to many query to API that could blacklist you and you improve the performance of your application. [Browse this page to discover the full list of connectors](Framework).
 * If the data source requires credentials to get accessed, it is a good idea to configure a template using `Config`. Hence, your credentials are not hard-coded in your script. [Browse this page to discover how to configure templates](Configuration).
 
-# Defining your own connectors
+## Creating your own connectors
 
 1. I advise you to start with a simple connector, e.g. `EntriesConnector` to see a minimal example.
 2. Then, as an exercise, copy this file and try to redevelop `JsonConnector` using `json` package.
