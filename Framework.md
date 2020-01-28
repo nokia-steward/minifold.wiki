@@ -1,6 +1,72 @@
+
+# Connectors
+
+<table class="wikitable" style="text-align:center;" width="max-content">
+<caption><b>minifold connectors and functions</b>
+</caption>
+<tbody><tr>
+  <th scope="col">File</th>
+  <th scope="col">Connector</th>
+  <th scope="col">Function</th>
+  <th scope="col">Overview</th>
+</tr><tr>
+  <td><a href="https://github.com/nokia/minifold/blob/master/src/csv.py"><code>csv.py</code></a></td>
+  <td><code>CsvConnector</code></td>
+  <td>N/A</td>
+  <td>Wrap a CSV file.</td>
+</tr><tr>
+  <td><a href="https://github.com/nokia/minifold/blob/master/src/dblp.py"><code>dblp.py</code></a></td>
+  <td><code>DblpConnector</code></td>
+  <td>N/A</td>
+  <td>Wrap a <a href="https://dblp.uni-trier.de">DBLP server</a>.</td>
+</tr><tr>
+  <td><a href="https://github.com/nokia/minifold/blob/master/src/download.py"><code>download.py</code></a></td>
+  <td><code>DownloadConnector</code></td>
+  <td><code>download</code></td>
+  <td>Download a web page.</td>
+</tr><tr>
+ <td><a href="https://github.com/nokia/minifold/blob/master/src/entries_connector.py"><code>entries_connector.py</code></a></td>
+ <td><code>EntriesConnector</code></td>
+ <td>N/A</td>
+ <td>Wrap a list of homogeneous python dicts.</td>
+</tr><tr>
+  <td><a href="https://github.com/nokia/minifold/blob/master/src/google_scholar.py"><code>google_scholar.py</code></a></td>
+  <td><code>GoogleScholarConnector</code></td>
+  <td>N/A</td>
+  <td>Wrap <a href="https://scholar.google.com/">Google Scholar</a>.</td>
+</tr><tr>
+  <td><a href="https://github.com/nokia/minifold/blob/master/src/hal.py"><code>hal.py</code></a></td>
+  <td><code>HalConnector</code></td>
+  <td>N/A</td>
+  <td>Wrap a <a href="https://hal.archives-ouvertes.fr/">HAL server</a>.</td>
+</tr><tr>
+  <td><a href="https://github.com/nokia/minifold/blob/master/src/html_table.py"><code>html_table.py</code></a></td>
+  <td><code>HtmlTableConnector</code></td>
+  <td><code>html_table</code></td>
+  <td>Wrap an table stored in an HTML file (e.g. LibreOffice Calc export) according to a list of column names.
+</td>
+</tr><tr>
+  <td><a href="https://github.com/nokia/minifold/blob/master/src/ldap.py"><code>ldap.py</code></a></td>
+  <td><code>LdapConnector</code></td>
+  <td>N/A</td>
+  <td>Wrap a <a href="https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol">LDAP server</a>. The <code>DN</code> is resolved according to the <code>FROM</code> clause of the Query.</td>
+</tr><tr>
+  <td><a href="https://github.com/nokia/minifold/blob/master/src/mongo.py"><code>mongo.py</code></a></td>
+  <td><code>MongoConnector</code></td>
+  <td>N/A</td>
+  <td>Wrap a <a href="https://www.mongodb.com">Mongo database</a>.</td>
+</tr><tr>
+  <td><a href="https://github.com/nokia/minifold/blob/master/src/twitter.py"><code>twitter.py</code></a></td>
+  <td><code>TwitterConnector</code></td>
+  <td>N/A</td>
+  <td>Wrap <a href="https://twitter.com">Twitter</a>.</td>
+</tr>
+</tbody>
+</table>
+
 # Operators
 
-<table class="wikitable" style="text-align:center; width:80%;">
+<table class="wikitable" style="text-align:center;" width="max-content">
 <caption><b>minifold operators</b>
 </caption>
 <tbody><tr>
@@ -72,74 +138,10 @@
   <td>Filters entries according to a given lambda function.</td>
 </tr></tbody></table>
 
-# Connectors
-
-<table class="wikitable" style="text-align:center; width:80%;">
-<caption><b>minifold connectors and functions</b>
-</caption>
-<tbody><tr>
-  <th scope="col">File</th>
-  <th scope="col">Connector</th>
-  <th scope="col">Function</th>
-  <th scope="col">Overview</th>
-</tr><tr>
-  <td><a href="https://github.com/nokia/minifold/blob/master/src/csv.py"><code>csv.py</code></a></td>
-  <td><code>CsvConnector</code></td>
-  <td>N/A</td>
-  <td>Wrap a CSV file.</td>
-</tr><tr>
-  <td><a href="https://github.com/nokia/minifold/blob/master/src/dblp.py"><code>dblp.py</code></a></td>
-  <td><code>DblpConnector</code></td>
-  <td>N/A</td>
-  <td>Wrap a <a href="https://dblp.uni-trier.de">DBLP server</a>.</td>
-</tr><tr>
-  <td><a href="https://github.com/nokia/minifold/blob/master/src/download.py"><code>download.py</code></a></td>
-  <td><code>DownloadConnector</code></td>
-  <td><code>download</code></td>
-  <td>Download a web page.</td>
-</tr><tr>
- <td><a href="https://github.com/nokia/minifold/blob/master/src/entries_connector.py"><code>entries_connector.py</code></a></td>
- <td><code>EntriesConnector</code></td>
- <td>N/A</td>
- <td>Wrap a list of homogeneous python dicts.</td>
-</tr><tr>
-  <td><a href="https://github.com/nokia/minifold/blob/master/src/google_scholar.py"><code>google_scholar.py</code></a></td>
-  <td><code>GoogleScholarConnector</code></td>
-  <td>N/A</td>
-  <td>Wrap <a href="https://scholar.google.com/">Google Scholar</a>.</td>
-</tr><tr>
-  <td><a href="https://github.com/nokia/minifold/blob/master/src/hal.py"><code>hal.py</code></a></td>
-  <td><code>HalConnector</code></td>
-  <td>N/A</td>
-  <td>Wrap a <a href="https://hal.archives-ouvertes.fr/">HAL server</a>.</td>
-</tr><tr>
-  <td><a href="https://github.com/nokia/minifold/blob/master/src/html_table.py"><code>html_table.py</code></a></td>
-  <td><code>HtmlTableConnector</code></td>
-  <td><code>html_table</code></td>
-  <td>Wrap an table stored in an HTML file (e.g. LibreOffice Calc export) according to a list of column names.
-</td>
-</tr><tr>
-  <td><a href="https://github.com/nokia/minifold/blob/master/src/ldap.py"><code>ldap.py</code></a></td>
-  <td><code>LdapConnector</code></td>
-  <td>N/A</td>
-  <td>Wrap a <a href="https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol">LDAP server</a>. The <code>DN</code> is resolved according to the <code>FROM</code> clause of the Query.</td>
-</tr><tr>
-  <td><a href="https://github.com/nokia/minifold/blob/master/src/mongo.py"><code>mongo.py</code></a></td>
-  <td><code>MongoConnector</code></td>
-  <td>N/A</td>
-  <td>Wrap a <a href="https://www.mongodb.com">Mongo database</a>.</td>
-</tr><tr>
-  <td><a href="https://github.com/nokia/minifold/blob/master/src/twitter.py"><code>twitter.py</code></a></td>
-  <td><code>TwitterConnector</code></td>
-  <td>N/A</td>
-  <td>Wrap <a href="https://twitter.com">Twitter</a>.</td>
-</tr>
-</tbody>
-</table>
 
 # Caching
 
-<table class="wikitable" style="text-align:center; width:80%;">
+<table class="wikitable" style="text-align:center;" width="max-content">
 <caption><b>minifold cache connectors</b>
 </caption>
 <tbody><tr>
