@@ -136,3 +136,33 @@
 </tr>
 </tbody>
 </table>
+
+# Caching
+
+<table class="wikitable" style="text-align:center; width:80%;">
+<caption><b>minifold cache connectors</b>
+</caption>
+<tbody><tr>
+  <th scope="col">File</th>
+  <th scope="col">Connector</th>
+  <th scope="col">Overview</th>
+</tr><tr>
+  <td><a href="https://github.com/nokia/minifold/blob/master/src/cache.py"><code>cache.py</code></a></td>
+  <td><code>JsonCacheConnector</code></td>
+  <td>Cache a stream of records using a local json file.</td>
+</tr><tr>
+  <td><a href="https://github.com/nokia/minifold/blob/master/src/cache.py"><code>cache.py</code></a></td>
+  <td><code>PickleCacheConnector</code></td>
+  <td>Cache a stream of records using a local pickle file.</td>
+</tr>
+<tr>
+  <td><a href="https://github.com/nokia/minifold/blob/master/src/cached.py"><code>cached.py</code></a></td>
+  <td><code>JsonCachedConnector</code></td>
+  <td>Wrap a json-based cache stored on the local storage.</td>
+</tr><tr>
+  <td><a href="https://github.com/nokia/minifold/blob/master/src/cached.py"><code>cached.py</code></a></td>
+  <td><code>PickleCachedConnector</code></td>
+  <td>Wrap a pickle-based cache stored on the local storage.</td>
+</tr>
+</tbody>
+</table>
