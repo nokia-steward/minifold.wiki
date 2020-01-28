@@ -1,7 +1,7 @@
 
 # Connectors
 
-<table class="wikitable" style="text-align:center;" width="max-content">
+<table class="wikitable" style="text-align:center;width='max-content' !important;">
 <caption><b>minifold connectors and functions</b>
 </caption>
 <tbody><tr>
@@ -66,7 +66,7 @@
 
 # Operators
 
-<table class="wikitable" style="text-align:center;" width="max-content">
+<table class="wikitable" style="text-align:center;width='max-content' !important;">
 <caption><b>minifold operators</b>
 </caption>
 <tbody><tr>
@@ -141,7 +141,7 @@
 
 # Caching
 
-<table class="wikitable" style="text-align:center;" width="max-content">
+<table class="wikitable" style="text-align:center;width='max-content' !important;">
 <caption><b>minifold cache connectors</b>
 </caption>
 <tbody><tr>
