@@ -2,7 +2,8 @@
 
 * [Overview](Home)
 * [Installation](Installation)
-* [Configuration](Configuration)
+* [Tutorial](Tutorial)
 * [Design](Design)
+* [Configuration](Configuration)
 * [Framework](Framework)
 * [Tests](Tests)
