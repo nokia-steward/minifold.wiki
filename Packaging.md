@@ -21,7 +21,7 @@ password = pypi-xxxxxxxxxxxxxxxxxxxxxx
 Check the package and upload it:
 
 ```sh
-python3 setup.py build sdist
+python3 setup.py sdist
 twine check dist/*
 twine upload dist/*
 ```
