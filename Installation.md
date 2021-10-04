@@ -17,14 +17,14 @@ sudo apt install python3
 ```
 Optional dependencies:
 ```shell
-sudo apt install python3-pycountry python3-ldap3 python3-setuptools python3-urllib3 python3-tweepy python3-xmltodict
+sudo apt install python3-pycountry python3-ldap3 python3-urllib3 python3-tweepy python3-xmltodict
 ```
 
 # Installation of minifold
 ## git
 
 ```shell
-sudo apt install git
+sudo apt install git python3-setuptools 
 mkdir ~/git
 cd ~/git
 git clone https://github.com/nokia/minifold 
