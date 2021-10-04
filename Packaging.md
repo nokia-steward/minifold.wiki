@@ -51,7 +51,7 @@ cd ~/git/minifold
 python3 setup.py bdist_rpm
 ```
 
-## ``.rpm`` package
+## ``.deb`` package
 
 To build the ``.deb`` package (in ``deb_dist/``), run:
 
