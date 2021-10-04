@@ -8,20 +8,21 @@ sudo apt update
 sudo apt install python3-twine
 ```
 
-2. Assuming you're involved in this package, configure your ``~/.pypirc`` by providing your PyPI login and the appropriate token. For further details, see [this link](https://packaging.python.org/guides/distributing-packages-using-setuptools/#uploading-your-project-to-pypi).
+2. Assuming you're involved in this package, configure your ``~/.pypirc`` by providing appropriate token. For further details, see [this link](https://packaging.python.org/guides/distributing-packages-using-setuptools/#uploading-your-project-to-pypi).
 
 ```
 [pypi]
-username = your_pypi_login
+username = __token__
 password = pypi-xxxxxxxxxxxxxxxxxxxxxx
 ```
 
 ## Rebuild the package
 
-Check the package and upload it:
+Build, check and upload the package:
 
 ```sh
 python3 setup.py sdist
+python3 -m build --wheel
 twine check dist/*
 twine upload dist/*
 ```
@@ -47,7 +48,7 @@ sudo apt install python3-setuptools python3-stdeb rpm
 To build the ``.rpm`` package (in ``dist/``), run:
 
 ```sh
-cd ~/git/minifold
+cd ~/git/minifold/
 python3 setup.py bdist_rpm
 ```
 
