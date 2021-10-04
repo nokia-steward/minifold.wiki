@@ -11,6 +11,7 @@ To use all connectors, it is advised (but optional) to also install the followin
 
 ## Debian, Ubuntu, etc.
 
+Required dependencies:
 ```shell
 sudo apt update
 sudo apt install python3
