@@ -4,8 +4,8 @@ Install pytest for Python 3:
 * Debian:
 
 ```sh
-apt-get update
-apt-get install python3-pytest
+apt update
+apt install python3-pytest
 ```
 
 # Running tests
