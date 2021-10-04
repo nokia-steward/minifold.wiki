@@ -36,9 +36,17 @@ sudo pip3 install minifold
 
 # Test
 
-Check if you can import minifold from your Python3 interpreter.
+Check if you can import ``minifold`` from your Python3 interpreter.
 
 ```shell
 python3
 >>> import minifold
+```
+
+If you have installed ``minifold`` through ``git``, you could run the test suite:
+
+```shell
+sudo apt install python3-pytest
+cd ~/git/minifold
+pytest-3
 ```
