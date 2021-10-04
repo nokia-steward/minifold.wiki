@@ -1,4 +1,14 @@
-# Requirements
+# Sanity check
+
+You should check whether you can import ``minifold`` modules. In your python3 interpreter, run for instance:
+
+```py
+import minifold
+from minifold.where import where
+```
+
+# Test suite
+## Requirements
 
 Install pytest for Python 3:
 * Debian:
@@ -8,7 +18,7 @@ apt update
 apt install python3-pytest
 ```
 
-# Running tests
+## Run tests 
 
 To run a single test, say `test_select.py`:
 
